@@ -2,8 +2,7 @@
 
 Lo script permette di creare una folla e di aggiungere delle animazioni casuali ad ogni componente.
 
-![ui_crowdCreation](https://github.com/Aleclock/crowdGenerator/blob/master/img/ui_crowdCreation.png)
-![ui_animation](https://github.com/Aleclock/crowdGenerator/blob/master/img/ui_animation.png)
+![ui_crowdCreation](https://github.com/Aleclock/crowdGenerator/blob/master/img/ui.png)
 
 L'interfaccia grafica, creata dalla funzione `createUI()`, è composta da due tab (*Crowd creation* e *Animation*). La prima permette di effettuare le seguenti operazioni:
 
